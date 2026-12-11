@@ -63,7 +63,7 @@ setInterval(()=>{if(accountId)activeTick()},250);
 setInterval(()=>{if(accountId)tick()},250);if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
 document.addEventListener('click',e=>{let b=e.target.closest('[data-exercise]');if(b)showInfo(b.dataset.exercise)});
 
-const apiBase='https://qpdwepowwvygveebksj.supabase.co';
+const apiBase='https://qpdwepowwvygvveebksj.supabase.co';
 const publicKey='sb_publishable_ZLwvrvHTuMTmBf78EBlMOg_JBuld9wq';
 let accessToken=null;
 async function request(path,options={}){
